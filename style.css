@@ -1,0 +1,26 @@
+.karta {
+    background-color: #00b7ff;
+    border: 30px solid #2cff3e;
+    border-radius: 30px;
+    padding: 16px;
+    margin: 16px;
+    width: 300px;
+    box-shadow: 2px 2px 12px rgba(0, 0, 0, 0.1);
+}
+
+.flex-kontejner {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+.body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    }
