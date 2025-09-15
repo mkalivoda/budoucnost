@@ -1,6 +1,6 @@
 .karta {
     background-color: #00b7ff;
-    border: 30px solid #2cff3e;
+    border: 20px solid #2cff3e;
     border-radius: 30px;
     padding: 16px;
     margin: 16px;
@@ -24,3 +24,11 @@
     padding: 0;
     text-align: center;
     }
+
+img {
+    width: 100%;
+    height: 150px;
+    border-radius: 10px;
+    object-fit: cover;
+    
+}
